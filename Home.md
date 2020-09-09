@@ -7,6 +7,7 @@ ik moest de pizza calculator maken voor een school opdracht, daarom staan er ook
 de pizza calculator werkt nu volgens mij helemaal goed. de pizza calculator bestanden heten: B1W3O1 wat staat voor blok 1, week 3 en opdracht 1. de rest van de bestanden zijn van andere opdrachten. 
 
 **English**
+
 I am Dutch, but tried to do the assignments in English so sorry if some things are not translated properly or if there is a combination of English and Dutch
 
 I had to do this assignment for school, so there are a number of other small exercises.
